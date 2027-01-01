@@ -29,19 +29,18 @@ body:
     validations:
       required: true
   - type: input
-    id: app_version
+    id: browser_version
     attributes:
-      label: App version
-      description: The version shown in the app (for example in Settings or About), or on the app's page in Settings > Apps.
-      placeholder: 1.0.0.0
+      label: Browser and version
+      description: For example, Edge 131 or Firefox 133.
+      placeholder: Edge 131
     validations:
       required: true
   - type: input
-    id: windows_version
+    id: device_os
     attributes:
-      label: Windows version
-      description: Shown in Settings > System > About. For example, Windows 11 24H2 or Windows 10 version 22H2.
-      placeholder: Windows 11 24H2
+      label: Device / operating system
+      placeholder: Windows 11
     validations:
       required: true
   - type: textarea

@@ -28,6 +28,15 @@ body:
       default: 10
     validations:
       required: true
+  - type: dropdown
+    id: which_version
+    attributes:
+      label: Which version
+      options:
+        - Windows app
+        - Web version
+    validations:
+      required: true
   - type: input
     id: app_version
     attributes:
@@ -40,10 +49,10 @@ body:
     id: windows_version
     attributes:
       label: Windows version
-      description: Shown in Settings > System > About. For example, Windows 11 24H2 or Windows 10 version 22H2.
+      description: Shown in Settings > System > About. For example, Windows 11 24H2 or Windows 10 version 22H2. If you use the web version, give your browser and version instead.
       placeholder: Windows 11 24H2
     validations:
-      required: true
+      required: false
   - type: textarea
     id: steps
     attributes:

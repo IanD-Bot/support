@@ -12,7 +12,7 @@ Chronos Scroll is published by Deck-Of-Jacks.
 
 ## About this app
 
-This is the support page for Chronos Scroll.
+Chronos Scroll is a Windows notes app that keeps notes as Markdown files on your PC.
 
 ## Report a problem
 

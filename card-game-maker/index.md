@@ -12,7 +12,7 @@ Card Game Maker is published by Deck-Of-Jacks.
 
 ## About this app
 
-This is the support page for Card Game Maker.
+Card Game Maker is for designing card games and comes as a Windows app and a web version.
 
 ## Report a problem
 

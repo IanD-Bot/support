@@ -12,7 +12,7 @@ The U in Web is published by Deck-Of-Jacks.
 
 ## About this app
 
-This is the support page for The U in Web.
+The U in Web is a web page that shows what your browser reveals to websites: [https://iand-bot.github.io/The-U-in-Web/](https://iand-bot.github.io/The-U-in-Web/).
 
 ## Report a problem
 
