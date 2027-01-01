@@ -1,0 +1,70 @@
+name: The U in Web
+description: Report a problem with The U in Web
+title: "[The U in Web] "
+labels:
+  - the-u-in-web
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please don't include personal information (such as your name, email, phone number, or address).
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - Classic Devices and Printers
+        - Classic Control
+        - Classic Chippy
+        - Classic Network Monitor
+        - Classic Firewall Advanced Rulesets
+        - Petty Darn File
+        - Classic File Manager
+        - Classic Music Maker
+        - Classic Storage Sorter
+        - Chronos Scroll
+        - Card Game Maker
+        - The U in Web
+      default: 11
+    validations:
+      required: true
+  - type: input
+    id: browser_version
+    attributes:
+      label: Browser and version
+      description: For example, Edge 131 or Firefox 133.
+      placeholder: Edge 131
+    validations:
+      required: true
+  - type: input
+    id: device_os
+    attributes:
+      label: Device / operating system
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, in order.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What happened instead. You can attach screenshots, but please leave out personal information.
+    validations:
+      required: true
